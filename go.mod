@@ -1,3 +1,4 @@
+// Deprecated: use github.com/hebcal/hebcal-go/hdate instead.
 module github.com/hebcal/hdate
 
 go 1.18

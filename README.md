@@ -3,6 +3,12 @@
 [![Build Status](https://github.com/hebcal/hdate/actions/workflows/go.yml/badge.svg)](https://github.com/hebcal/hdate/actions/workflows/go.yml)
 [![GoDoc](https://pkg.go.dev/badge/github.com/hebcal/hdate?status.svg)](https://pkg.go.dev/github.com/hebcal/hdate)
 
+> [!WARNING]
+> **Deprecated:** this module is no longer maintained. Use
+> [`github.com/hebcal/hebcal-go/hdate`](https://pkg.go.dev/github.com/hebcal/hebcal-go/hdate) instead.
+> See the [hebcal-go v0.80 migration notes](https://github.com/hebcal/hebcal-go/releases)
+> for details, including the new `greg.RD` day-number type.
+
 Hebcal's `hdate` package converts between Hebrew and Gregorian dates.
 
 It also includes functions for calculating personal anniversaries

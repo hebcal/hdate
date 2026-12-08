@@ -4,6 +4,10 @@
 // (Yahrzeit, Birthday) according to the Hebrew calendar.
 //
 // See also https://en.wikipedia.org/wiki/Rata_Die
+//
+// Deprecated: This module is no longer maintained. Use [github.com/hebcal/hebcal-go/hdate] instead.
+//
+// [github.com/hebcal/hebcal-go/hdate]: https://pkg.go.dev/github.com/hebcal/hebcal-go/hdate
 package hdate
 
 // Hebcal - A Jewish Calendar Generator
